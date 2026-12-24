@@ -1,4 +1,4 @@
-<p align="center"><a href="https://drive.google.com/file/d/1JAVV341aIuRwdGKmHGlQ624enas7lme0/view"><img src="assets/banner.webp" alt="Hawk Center, Topolo, LIS. Tower, Penrose Community, NOT A HOTEL Tokyo, Epicon and Banyan Tree Manila Bay" width="100%"></a></p>
+<p align="center"><a href="https://github.com/LotusFlowerRain/buildings"><img src="assets/banner.webp" alt="Hawk Center, Topolo, LIS. Tower, Penrose Community, NOT A HOTEL Tokyo, Epicon and Banyan Tree Manila Bay" width="100%"></a></p>
 
 # Hi, I'm Bill 👋
 
@@ -6,23 +6,11 @@
 
 I love golf and coding. I played competitive golf at Stanford, where I also did my master's in civil engineering. These days I lead software at [CARMIE](https://carmieworld.com).
 
-I trained as a structural engineer, so I came to code the long way round. Setting up the same building model again and again is dull work, and writing a script to do it for me was a lot more fun.
+I trained as a structural engineer, so I came to code the long way round. Setting up the same building model again and again is dull work, and writing a script to do it for me was a lot more fun. [The buildings I worked on and my architecture portfolio are here](https://github.com/LotusFlowerRain/buildings).
 
 ## Tools I use
 
 <picture><source media="(max-width: 600px)" srcset="assets/stack-phone.svg"><img src="assets/stack.svg" alt="TypeScript, Python, C#, Unity, Node.js, Supabase, Postgres, Astro, Blender, Figma, Claude Code"></picture>
-
-## Buildings
-
-In 2025 I was a structural engineering intern at Buro Happold in San Francisco. I worked on [these three](https://github.com/LotusFlowerRain/buildings), the last three pictures at the top.
-
-**NOT A HOTEL, Tokyo Bay.** There's a giant steel KAWS figure on the roof of a clifftop house. I designed the frame inside it that keeps it standing when the wind picks up.
-
-**Epicon, Saudi Arabia.** Two towers planned for the desert coast, the taller one 275 metres. I worked on the earthquake design, and wrote the script that sets up the structural models.
-
-**Banyan Tree, Manila Bay.** Could this hotel tower be steel instead of concrete? I studied what that would do to the structure, the cost and the schedule.
-
-The first four pictures are my own designs, from [my architecture portfolio](https://drive.google.com/file/d/1JAVV341aIuRwdGKmHGlQ624enas7lme0/view).
 
 ## Software
 
