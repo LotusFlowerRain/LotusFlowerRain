@@ -8,23 +8,21 @@ I trained as a structural engineer, so I came to code the long way round. Settin
 
 ## Tools I use
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img src="assets/tools-light.svg" alt="AutoCAD, TypeScript, Revit, Python, Rhino, Unity, ETABS, JavaScript, SAP2000, C#, Fusion 360, Node.js, ANSYS, Supabase, MATLAB, C++, Blender, Java, InDesign, Postgres, PKPM, Docker, SpaceClaim, Astro, Bluebeam, Figma, Primavera P6, HTML, Argus, CSS, Excel, Claude Code, LaTeX" width="100%" height="68"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img src="assets/tools-light.svg" alt="TypeScript, Python, Unity, JavaScript, C#, Node.js, Supabase, C++, Blender, Java, Postgres, MATLAB, Docker, Astro, Figma, HTML, CSS, InDesign, Claude Code, Excel, LaTeX" width="100%" height="68"></picture>
 
 ## Buildings
 
 In 2025 I was a structural engineering intern at Buro Happold in San Francisco. I worked on these three.
 
-<a href="#buildings"><img src="assets/projects.svg" alt="Scrolling pictures of NOT A HOTEL Tokyo, Epicon and Banyan Tree Manila Bay" width="100%"></a>
+<a href="https://github.com/LotusFlowerRain/buildings"><img src="assets/projects.svg" alt="Scrolling pictures of NOT A HOTEL Tokyo, Epicon and Banyan Tree Manila Bay" width="100%"></a>
 
 **NOT A HOTEL, Tokyo Bay.** There's a giant steel KAWS figure on the roof of a clifftop house. I designed the frame inside it that keeps it standing when the wind picks up.
 
-**Epicon, Saudi Arabia.** Two towers planned for the desert coast, the taller one 275 metres. I worked on the earthquake design, and wrote the script that sets up the ETABS models.
+**Epicon, Saudi Arabia.** Two towers planned for the desert coast, the taller one 275 metres. I worked on the earthquake design, and wrote the script that sets up the structural models.
 
 **Banyan Tree, Manila Bay.** Could this hotel tower be steel instead of concrete? I studied what that would do to the structure, the cost and the schedule.
 
-Before that, I spent the summer of 2023 at the Beijing Institute of Architectural Design, with Chinese building codes, AutoCAD drawings and plenty of hand calculations. In 2026 I tried the other side of the table at GH America, a developer, working on the numbers for Fallon 580 in Dublin, California.
-
-The four designs at the top are my own. They're all in [my architecture portfolio](https://drive.google.com/file/d/1JAVV341aIuRwdGKmHGlQ624enas7lme0/view).
+The four designs at the top of the page are my own, from [my architecture portfolio](https://drive.google.com/file/d/1JAVV341aIuRwdGKmHGlQ624enas7lme0/view).
 
 ## Software
 
