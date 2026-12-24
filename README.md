@@ -2,6 +2,8 @@
 
 # Hi, I'm Bill 👋
 
+<img src="https://api.statusbadges.me/badge/status/212598109614768128?simple=true" alt="Whether I'm online on Discord"> <img src="https://api.statusbadges.me/badge/spotify/212598109614768128" alt="What I'm listening to on Spotify">
+
 I love golf and coding. I played competitive golf at Stanford, where I also did my master's in civil engineering. These days I lead software at [CARMIE](https://carmieworld.com).
 
 I trained as a structural engineer, so I came to code the long way round. Setting up the same building model again and again is dull work, and writing a script to do it for me was a lot more fun.
