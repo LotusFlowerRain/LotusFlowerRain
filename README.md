@@ -10,7 +10,7 @@ I trained as a structural engineer, so I came to code the long way round. Settin
 
 ## Tools I use
 
-<picture><source media="(max-width: 600px)" srcset="assets/stack-phone.svg"><img src="assets/stack.svg" alt="TypeScript, Python, C#, Unity, Node.js, Supabase, Postgres, Astro, Blender, Figma, Claude Code"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/toolbox-phone.svg"><img src="assets/toolbox.svg" alt="TypeScript, JavaScript, Python, C#, C++, Java, Unity, Node.js, Supabase, Postgres, Docker, Astro, Blender, Figma, Claude Code"></picture>
 
 ## Software
 
