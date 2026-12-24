@@ -1,4 +1,4 @@
-<p align="center"><a href="https://drive.google.com/file/d/1JAVV341aIuRwdGKmHGlQ624enas7lme0/view"><img src="assets/banner.webp" alt="Four of my designs: Hawk Center, Topolo, LIS. Tower and Penrose Community" width="620"></a></p>
+<p align="center"><a href="https://drive.google.com/file/d/1JAVV341aIuRwdGKmHGlQ624enas7lme0/view"><img src="assets/banner.webp" alt="Hawk Center, Topolo, LIS. Tower, Penrose Community, NOT A HOTEL Tokyo, Epicon and Banyan Tree Manila Bay" width="100%"></a></p>
 
 # Hi, I'm Bill 👋
 
@@ -10,13 +10,11 @@ I trained as a structural engineer, so I came to code the long way round. Settin
 
 ## Tools I use
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img src="assets/tools-light.svg" alt="TypeScript, Python, Unity, JavaScript, C#, Node.js, Supabase, C++, Blender, Java, Postgres, MATLAB, Docker, Astro, Figma, HTML, CSS, InDesign, Claude Code, Excel, LaTeX" width="100%" height="68"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/tools-phone.svg"><img src="assets/tools.svg" alt="TypeScript, Python, Unity, JavaScript, C#, Node.js, Supabase, C++, Blender, Java, Postgres, MATLAB, Docker, Astro, Figma, HTML, CSS, InDesign, Claude Code, Excel, LaTeX" width="100%"></picture>
 
 ## Buildings
 
-In 2025 I was a structural engineering intern at Buro Happold in San Francisco. I worked on these three.
-
-<a href="https://github.com/LotusFlowerRain/buildings"><img src="assets/projects.svg" alt="Scrolling pictures of NOT A HOTEL Tokyo, Epicon and Banyan Tree Manila Bay" width="100%"></a>
+In 2025 I was a structural engineering intern at Buro Happold in San Francisco. I worked on [these three](https://github.com/LotusFlowerRain/buildings), the last three pictures at the top.
 
 **NOT A HOTEL, Tokyo Bay.** There's a giant steel KAWS figure on the roof of a clifftop house. I designed the frame inside it that keeps it standing when the wind picks up.
 
@@ -24,7 +22,7 @@ In 2025 I was a structural engineering intern at Buro Happold in San Francisco. 
 
 **Banyan Tree, Manila Bay.** Could this hotel tower be steel instead of concrete? I studied what that would do to the structure, the cost and the schedule.
 
-The four designs at the top of the page are my own, from [my architecture portfolio](https://drive.google.com/file/d/1JAVV341aIuRwdGKmHGlQ624enas7lme0/view).
+The first four pictures are my own designs, from [my architecture portfolio](https://drive.google.com/file/d/1JAVV341aIuRwdGKmHGlQ624enas7lme0/view).
 
 ## Software
 
