@@ -2,7 +2,7 @@
 
 # Hi, I'm Bill 👋
 
-<img src="https://api.statusbadges.me/badge/status/212598109614768128?simple=true" alt="Whether I'm online on Discord"> <img src="https://api.statusbadges.me/badge/spotify/212598109614768128" alt="What I'm listening to on Spotify">
+<img src="https://api.statusbadges.me/badge/status/212598109614768128?simple=true" alt="Whether I'm online on Discord"> <img src="https://api.statusbadges.me/badge/playing/212598109614768128" alt="What I'm playing"> <img src="https://api.statusbadges.me/badge/vscode/212598109614768128" alt="What I'm coding in VS Code"> <img src="https://api.statusbadges.me/badge/spotify/212598109614768128" alt="What I'm listening to on Spotify">
 
 I love golf and coding. I played competitive golf at Stanford, where I also did my master's in civil engineering. These days I lead software at [CARMIE](https://carmieworld.com).
 
