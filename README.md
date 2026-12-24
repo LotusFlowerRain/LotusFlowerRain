@@ -8,7 +8,7 @@ I trained as a structural engineer, so I came to code the long way round. Settin
 
 ## Tools I use
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-engineering-dark.svg"><img src="assets/tools-engineering-light.svg" alt="ETABS, SAP2000, PKPM, ANSYS, SpaceClaim, MATLAB, AutoCAD, Revit, Rhino, Fusion 360, Blender, InDesign, Bluebeam, Primavera P6, Argus, Excel, LaTeX" width="408"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-code-dark.svg"><img src="assets/tools-code-light.svg" alt="TypeScript, JavaScript, Python, C#, C++, Java, Node.js, Astro, HTML, CSS, Unity, Supabase, Postgres, Docker, Netlify, Cloudflare, Figma, Claude Code" width="408"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img src="assets/tools-light.svg" alt="AutoCAD, TypeScript, Revit, Python, Rhino, Unity, ETABS, JavaScript, SAP2000, C#, Fusion 360, Node.js, ANSYS, Supabase, MATLAB, C++, Blender, Java, InDesign, Postgres, PKPM, Docker, SpaceClaim, Astro, Bluebeam, Figma, Primavera P6, HTML, Argus, CSS, Excel, Claude Code, LaTeX" width="100%" height="68"></picture>
 
 ## Buildings
 
