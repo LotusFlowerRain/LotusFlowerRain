@@ -12,14 +12,6 @@ I trained as a structural engineer, so I came to code the long way round. Settin
 
 <picture><source media="(max-width: 600px)" srcset="assets/toolbox-phone.svg"><img src="assets/toolbox.svg" alt="TypeScript, JavaScript, Python, C#, C++, Java, Unity, Node.js, Supabase, Postgres, Docker, Astro, Blender, Figma, Claude Code"></picture>
 
-## Software
-
-**[CARMIE](https://carmieworld.com).** A collectible character and the app that goes with it. I lead the website, the backend and the app. The code is private, but the website is up.
-
-**[Tee-SheePa](https://github.com/LotusFlowerRain/Tee-SheePa).** Every slow round of golf has one group causing it. This shows the pro shop which one. It's open source.
-
-**[Argn](https://argn.ai).** Leasing teams give apartment tours all day, and Argn helps them learn from each one. I was a product engineer there and worked on the mobile app.
-
 ## Research
 
 I spent two years in a lab at the University of Illinois, much of it learning to 3D print soft magnetic material. [This is the paper](https://doi.org/10.1016/j.addma.2025.104770) I co-authored.
