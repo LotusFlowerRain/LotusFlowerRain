@@ -6,7 +6,7 @@
 
 I love golf and coding. I played competitive golf at Stanford, where I also did my master's in civil engineering. These days I lead software at [CARMIE](https://carmieworld.com).
 
-I trained as a structural engineer, so I came to code the long way round. Setting up the same building model again and again is dull work, and writing a script to do it for me was a lot more fun. [The buildings I worked on and my architecture portfolio are here](https://github.com/LotusFlowerRain/buildings).
+I love the art of structural engineering and architecture. [The buildings I worked on and my architecture portfolio are here](https://github.com/LotusFlowerRain/buildings).
 
 ## Tools I use
 
