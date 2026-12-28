@@ -16,7 +16,7 @@ I love the art of structural engineering and architecture. [The buildings I work
 
 ## Research
 
-I spent two years in a lab at the University of Illinois, much of it learning to 3D print soft magnetic material. [This is the paper](https://doi.org/10.1016/j.addma.2025.104770) I co-authored.
+I spent two years in a lab at the University of Illinois, much of it learning to 3D print magnetic soft materials. [This is the paper](https://doi.org/10.1016/j.addma.2025.104770) I co-authored.
 
 ## Say hi
 
