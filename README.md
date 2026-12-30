@@ -6,6 +6,8 @@
 
 I love golf and coding. I played competitive golf at Stanford, where I also did my master's in civil engineering. These days I lead software at [CARMIE](https://carmieworld.com).
 
+You can see more of my work at [www.zeyul.com](https://www.zeyul.com).
+
 I made my own yardage book for a round at Pebble Beach. [Now it's a free AI skill, so you can make one for your course too](https://github.com/LotusFlowerRain/yardage-book).
 
 I love the art of structural engineering and architecture. [The buildings I worked on and my architecture portfolio are here](https://github.com/LotusFlowerRain/buildings).
